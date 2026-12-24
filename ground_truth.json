@@ -1,0 +1,16 @@
+
+
+
+{
+  "test_invoice.png": {
+    "company_name": "ABC TECHNOLOGIES",
+    "invoice_number": "INV-1001",
+    "invoice_date": "08/10/2026",
+    "customer_name": "XYZ Solutions",
+    "product": "Laptop",
+    "quantity": 1,
+    "amount": 50000,
+    "gst": 9000,
+    "total": 59000
+  }
+}
